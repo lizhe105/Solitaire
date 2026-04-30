@@ -1,0 +1,14 @@
+# Cocos2d 编译产物
+/Debug.win32/
+/Release.win32/
+*.pch
+*.obj
+*.lib
+*.pdb
+*.exe
+
+# VS 配置文件
+.vs/
+*.sdf
+*.suo
+*.user
